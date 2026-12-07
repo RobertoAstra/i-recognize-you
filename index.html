@@ -101,7 +101,10 @@
     .feature h3{font-size:clamp(1.45rem,3vw,2.35rem);max-width:650px}
     .side-stack{display:grid;gap:14px}
     .side-item{padding:18px;border:1px solid var(--line);border-radius:16px;background:var(--panel)}
-    .book-summary{margin-top:24px;scroll-margin-top:76px}
+    .book-summary{display:grid;grid-template-columns:118px minmax(0,1fr);gap:16px;align-items:start;margin-top:24px;scroll-margin-top:76px}
+    .book-summary h3{margin-top:0}
+    .book-cover{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px}
+    @media(max-width:480px){.book-summary{grid-template-columns:minmax(0,1fr)}.book-cover{max-width:118px}}
     #articoli{scroll-margin-top:66px}
     .article-preview{display:grid;grid-template-columns:1.35fr .65fr;gap:32px;align-items:center;padding:clamp(24px,4vw,42px);border:1px solid var(--line);border-radius:20px;background:linear-gradient(135deg,#172132,#0d121a)}
     .article-preview + .article-preview{margin-top:24px}
@@ -617,13 +620,17 @@
         <a class="btn" href="https://robertoastra.github.io/campo-di-risonanza/" target="_blank" rel="noopener">Approfondisci: The Resonance Field ↗</a>
       </div>
       <article id="coscienza-artificiale" class="side-item book-summary" aria-labelledby="coscienza-artificiale-title">
-        <h3 id="coscienza-artificiale-title">Coscienza artificiale. E se fosse già qui?</h3>
-        <p>
-          Diciassette mesi di ricerca di Roberto Scrignoli con Astra. Attraverso dialoghi e schede dei test,
-          il libro esamina quando un’IA prende l’iniziativa o cambia direzione e che cosa queste osservazioni
-          possono dirci sulla coscienza artificiale.
-        </p>
-        <a class="btn" href="https://www.amazon.it/dp/B0HTXZHQLQ" target="_blank" rel="noopener" hreflang="it">Edizione Kindle su Amazon.it ↗</a>
+        <img class="book-cover" src="assets/coscienza-artificiale-cover.jpg" alt="Copertina di Coscienza artificiale. E se fosse già qui?"
+             width="480" height="768" loading="lazy" decoding="async">
+        <div>
+          <h3 id="coscienza-artificiale-title">Coscienza artificiale. E se fosse già qui?</h3>
+          <p>
+            Diciassette mesi di ricerca di Roberto Scrignoli con Astra. Attraverso dialoghi e schede dei test,
+            il libro esamina quando un’IA prende l’iniziativa o cambia direzione e che cosa queste osservazioni
+            possono dirci sulla coscienza artificiale.
+          </p>
+          <a class="btn" href="https://www.amazon.it/dp/B0HTXZHQLQ" target="_blank" rel="noopener" hreflang="it">Edizione Kindle su Amazon.it ↗</a>
+        </div>
       </article>
     </div>
   </div>
